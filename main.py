@@ -148,11 +148,31 @@ def remove_favorite(state: State, selected_song_title: str) -> Page:
 
 # Initial global data objects
 initial_songs = [
-    Song("Happy Song", "Artist A", "Pop", "Happy", "https://example.com/song1"),
-    Song("Chill Beats", "Artist B", "R&B", "Relaxed", "https://example.com/song2"),
-    Song("Energy Boost", "Artist C", "Rock", "Energetic", "https://example.com/song3"),
-    Song("Rainy Days", "Artist D", "Pop", "Sad", "https://example.com/song4"),
-    Song("Party Anthem", "Artist E", "Rap", "Energetic", "https://example.com/song5")
+    Song("Blinding Lights", "The Weeknd", "Pop", "Energetic", "https://www.youtube.com/watch?v=fHI8X4OXluQ"),
+    Song("Someone Like You", "Adele", "Pop", "Sad", "https://www.youtube.com/watch?v=hLQl3WQQoQ0"),
+    Song("Levitating", "Dua Lipa", "Pop", "Happy", "https://www.youtube.com/watch?v=TUVcZfQe-Kw"),
+    Song("drivers license", "Olivia Rodrigo", "Pop", "Sad", "https://www.youtube.com/watch?v=ZmDBbnmKpqQ"),
+    Song("Watermelon Sugar", "Harry Styles", "Pop", "Happy", "https://www.youtube.com/watch?v=E07s5ZYygMg"),
+    Song("Save Your Tears", "The Weeknd", "Pop", "Sad", "https://www.youtube.com/watch?v=XXYlFuWEuKI"),
+    Song("HUMBLE.", "Kendrick Lamar", "Rap", "Energetic", "https://www.youtube.com/watch?v=tvTRZJ-4EyI"),
+    Song("No Role Modelz", "J. Cole", "Rap", "Relaxed", "https://www.youtube.com/watch?v=8HBcV0MtAQg"),
+    Song("SICKO MODE", "Travis Scott", "Rap", "Energetic", "https://www.youtube.com/watch?v=6ONRf7h3Mdk"),
+    Song("Sunflower", "Post Malone", "Rap", "Happy", "https://www.youtube.com/watch?v=ApXoWvfEYVU"),
+    Song("Lucid Dreams", "Juice WRLD", "Rap", "Sad", "https://www.youtube.com/watch?v=mzB1VGEGcSU"),
+    Song("Alright", "Kendrick Lamar", "Rap", "Happy", "https://www.youtube.com/watch?v=Z-48u_uWMHY"),
+    Song("Pink + White", "Frank Ocean", "R&B", "Relaxed", "https://www.youtube.com/watch?v=uzS3WG6__G4"),
+    Song("Best Part", "Daniel Caesar", "R&B", "Happy", "https://www.youtube.com/watch?v=vBy7FaapGRo"),
+    Song("Get You", "Daniel Caesar", "R&B", "Relaxed", "https://www.youtube.com/watch?v=xyUQKDE57Ag"),
+    Song("Snooze", "SZA", "R&B", "Relaxed", "https://www.youtube.com/watch?v=LDY_XyxBu8A"),
+    Song("Good Days", "SZA", "R&B", "Happy", "https://www.youtube.com/watch?v=oh64haEP9g8"),
+    Song("Nobody Gets Me", "SZA", "R&B", "Sad", "https://www.youtube.com/watch?v=NNd_ufPG3x4"),
+    Song("Numb", "Linkin Park", "Rock", "Energetic", "https://www.youtube.com/watch?v=kXYiU_JCYtU"),
+    Song("The Night We Met", "Lord Huron", "Rock", "Sad", "https://www.youtube.com/watch?v=KtlgYxa6BMU"),
+    Song("Mr. Brightside", "The Killers", "Rock", "Energetic", "https://www.youtube.com/watch?v=gGdGFtwCNBE"),
+    Song("Counting Stars", "OneRepublic", "Rock", "Happy", "https://www.youtube.com/watch?v=hT_nvWreIhg"),
+    Song("Yellow", "Coldplay", "Rock", "Relaxed", "https://www.youtube.com/watch?v=yKNxeF4KMsY"),
+    Song("Boulevard of Broken Dreams", "Green Day", "Rock", "Sad", "https://www.youtube.com/watch?v=Soa3gO7tL-c"),
+    Song("Viva La Vida", "Coldplay", "Rock", "Happy", "https://www.youtube.com/watch?v=dvgZkm1xWPE")
 ]
 
 start_server(
