@@ -7,6 +7,7 @@ Music Mood Matcher is a Python web application built with Drafter that helps use
 Users can select how they are feeling, choose a genre, and receive song recommendations that match their selections. They can also save songs to a favorites list and manage their saved music.
 
 Link to website: https://ableiler.github.io/Music_mood_matcher/
+
 Link to video: https://drive.google.com/file/d/151bPXFKq1mfeCioShUXJaI98rVkL64Zs/view?usp=sharing 
 
 # ✨ Features
